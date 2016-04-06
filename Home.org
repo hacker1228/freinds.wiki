@@ -1,5 +1,5 @@
 Welcome to the freinds wiki!
-====body{
+==body{
 	margin: 0px;
 	padding: 0px;
 }
@@ -3281,4 +3281,4 @@ table.guest-commenting td label.hint {
 	z-index: 1;
 }
 
-/* END of FileUploadModule.css fragment */`
+/* END of FileUploadModule.css fragment */`==
