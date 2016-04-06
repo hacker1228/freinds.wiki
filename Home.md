@@ -1,1 +1,1 @@
-freinds/stylesheets/github-dark.css
+[my site](freinds/stylesheets/github-dark.css)
